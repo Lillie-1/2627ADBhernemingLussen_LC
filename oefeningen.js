@@ -97,3 +97,79 @@ for(let i = 1; i<=10; i++){
     const tafel = i*7
     console.log(`${i} x 7 = ${tafel}`);   
 }
+
+//oefening 9
+//Gebruik een for-lus om alle even getallen tussen 0 en 20 (inclusief) op het scherm te tonen.
+console.log("--oefening 9---");
+
+for(let i = 0; i<=20; i++ ){
+    if(i %2 === 0){
+        console.log(i);        
+    }
+}
+
+//oefening 10
+//Bereken met een for-lus de som van alle getallen van 1 tot en met 50 en
+// toon alleen het eindresultaat.
+console.log("--oefening 10---");
+
+for(let i= 1; i<=50; i++){
+       
+}
+
+//oefening 11
+//Je hebt spaargeld = 0 en je spaart elke week 15 euro. 
+// Gebruik een while-lus om te berekenen hoeveel weken het duurt 
+// voordat je minstens 100 euro hebt gespaard.
+console.log("--oefening 11---");
+
+let spaargeld = 0;
+let week = 0;
+while(spaargeld<100){
+    spaargeld +=15
+    week++
+    console.log(`${week}: ${spaargeld}`);    
+}
+
+//oefening 12
+//Start met getal = 1. Blijf dit getal verdubbelen (getal = getal * 2)
+//  zolang het kleiner is dan 1000. Print elke tussenstap.
+console.log("--oefening 12---");
+
+//oefening 13
+//Maak een array met pogingen: 
+//Gebruik een while-lus om door de pogingen te gaan totdat het juiste wachtwoord ("geheim123") 
+// is gevonden.
+console.log("--oefening 13---");
+
+const pogingen = ["1234", "admin", "welkom", "geheim123", "test"];
+let Wachtwoorden = pogingen[0]
+while(Wachtwoorden<3){
+    Wachtwoorden++;
+    console.log(Wachtwoorden);  
+}
+console.log("juist wachtwoord");
+
+//oefening 14
+//Een smartphone heeft batterij = 20 procent. 
+// Zolang de batterij minder dan 100% is, 
+// laadt hij elke minuut met 15% op 
+// (zorg dat hij niet boven 100% uitkomt of stop zodra hij 100% bereikt). 
+// Toon het percentage per minuut.
+console.log("--oefening 14---");
+
+let batterij= 20;
+let minuut= 0;
+while(batterij<=100){
+    batterij +=15;
+    console.log(`minuut ${minuut++} = ${batterij}%`);  
+}
+
+//oefening 15
+//Gebruik een while-lus om alle machten van 3 te tonen die kleiner zijn dan 500
+console.log("--oefening 15---");
+let macht= 3;
+while(macht<500){
+    let uitkomst= macht**2;
+    console.log(uitkomst);   
+}
