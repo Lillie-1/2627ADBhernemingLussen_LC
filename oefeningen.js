@@ -70,3 +70,30 @@ if(score<10){
 }else{
     console.log("Grote onderscheiding");
 }
+
+//oefening 6
+//Gebruik een for-lus om de getallen van 1 tot en met 10 onder elkaar in de console te printen.
+console.log("--oefening 6---");
+
+for(let i=1; i<=10; i++){
+    console.log(i);   
+}
+
+//oefening 7
+// Print de getallen van 10 naar 1 in de console en eindig na de lus met de tekst "Lancering!".
+console.log("--oefening 7---");
+
+for (let i = 10; i >=1; i--) {
+    console.log(i);
+}
+console.log("Lancering!");
+
+//oefening 8
+//Kies een getal (bijv. 7) en print de volledige tafel van vermenigvuldiging 
+// van 1 tot en met 10 (bijv. 1 x 7 = 7, 2 x 7 = 14, ...).
+console.log("--oefening 8---");
+
+for(let i = 1; i>=10; i++){
+    let tafel = i*7
+    console.log(`${i} x 7 = ${tafel}`);   
+}
