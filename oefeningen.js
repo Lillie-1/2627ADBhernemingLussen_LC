@@ -37,15 +37,36 @@ if (getal %2 === 0) {
 }else{
     console.log(`${getal} is oneven`);    
 }
-
+//oefening 4
 //Een klant koopt voor een bepaald bedrag.
 //  Als het bedrag hoger is dan 50 euro, 
 // krijgt de klant 10% korting.
 //  Bereken en toon de uiteindelijke prijs die de klant moet betalen.
 console.log("--oefening 4---");
 
-let bedrag = 23;
+let bedrag = 63;
+const korting = bedrag /100 *10
+if (bedrag>50) {
+    console.log(bedrag - korting);   
+}else{
+    console.log(bedrag);    
+}
 
-if (bedrag) {
-    
+//oefening 5
+//Zet een score op 20 (score) om naar een beoordeling:
+//Minder dan 10: "Onvoldoende"
+//Van 10 tot en met 13: "Voldoende"
+//Van 14 tot en met 17: "Onderscheiding"
+//18 of meer: "Grote onderscheiding"
+console.log("--oefening 5---");
+let score = 19;
+
+if(score<10){
+    console.log("Onvoldoende");  
+} else if(score >=10 && score <=13){
+    console.log("Voldoende"); 
+}else if(score >=14 && score <=17){
+    console.log("Onderscheiding");  
+}else{
+    console.log("Grote onderscheiding");
 }
