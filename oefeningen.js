@@ -93,7 +93,7 @@ console.log("Lancering!");
 // van 1 tot en met 10 (bijv. 1 x 7 = 7, 2 x 7 = 14, ...).
 console.log("--oefening 8---");
 
-for(let i = 1; i>=10; i++){
-    let tafel = i*7
+for(let i = 1; i<=10; i++){
+    const tafel = i*7
     console.log(`${i} x 7 = ${tafel}`);   
 }
